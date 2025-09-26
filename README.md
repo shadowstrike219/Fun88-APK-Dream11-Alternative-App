@@ -3,7 +3,7 @@
 <img width="1280" height="720" alt="mobile apps (1)" src="https://github.com/user-attachments/assets/44e3fd7a-26f4-4ab6-9bf7-a1f8fac68436" />
 
 
-# Download: 👉 https://www.fun88inid.com/ 👈📲
+# Download: 👉 https://www.fun88ind.com/ 👈📲
 
 ## What is Fun88 India APK?
 Fun88 India APK is part of the larger Fun88 brand, which has operated across Asian and global markets for many years. In India, it positions itself as a comprehensive iGaming and betting platform—something that many players view as a Dream11 alternative app, especially if they want more than fantasy sports. 
